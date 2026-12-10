@@ -43,7 +43,7 @@ But it's there for a disaster scenario.
 1. Ensure the `RECOVERY_ITEM_ID` matches the Secure Note in 1Password containing
    the markdown file.
 
-2. Ensure the `wrangler.toml` matches your desired worker deployment
+2. Ensure `cloudflare.config.ts` matches your desired Worker deployment
    configuration.
 
 3. Deploy the worker and configuration using `make deploy`.
